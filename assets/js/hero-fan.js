@@ -6,19 +6,7 @@
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var hero = document.querySelector(".hx");
   var fan = document.getElementById("fan");
-  var header = document.getElementById("header");
   if (!hero) return;
-  document.body.classList.add("hx-on");
-
-  /* header contrast while over the dark hero */
-  function updateHeader() {
-    if (!header) return;
-    header.classList.toggle("hx-over", hero.getBoundingClientRect().bottom > header.offsetHeight + 8);
-  }
-  addEventListener("scroll", updateHeader, { passive: true });
-  addEventListener("resize", updateHeader);
-  updateHeader();
-
   /* magnetic CTA buttons */
   if (!reduced && matchMedia("(hover: hover)").matches) {
     document.querySelectorAll(".hx .btn").forEach(function (b) {
