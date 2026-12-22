@@ -20,6 +20,7 @@ SVC_ICON = {
     "custom-apparel": '<svg viewBox="0 0 24 24" fill="none"><path d="M6 4l3 2h6l3-2 3 4-3 2v10H6V10L3 8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
     "promotional-products": '<svg viewBox="0 0 24 24" fill="none"><path d="M4 8h16v12H4zM4 8l2-4h12l2 4M9 12h6" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>',
     "awards": '<svg viewBox="0 0 24 24" fill="none"><path d="M8 4h8v4a4 4 0 01-8 0zM6 6H4v2a3 3 0 003 3M18 6h2v2a3 3 0 01-3 3M9 20h6l-1-4h-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>',
+    "signs-banners-stickers": '<svg viewBox="0 0 24 24" fill="none"><path d="M5 21V4M5 5h13l-3 4 3 4H5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     "laser-engraving": '<svg viewBox="0 0 24 24" fill="none"><path d="M3 17l8-8 4 4M14 6l4 4 3-3-4-4zM5 21l3-1 1-3" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>',
     "personalized-gifts": '<svg viewBox="0 0 24 24" fill="none"><path d="M4 9h16v11H4zM3 5h18v4H3zM12 5v15M9 5s-2-3 1-3 2 3 2 3M15 5s2-3-1-3-2 3-2 3" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>',
 }
@@ -349,9 +350,68 @@ SERVICES = {
         ],
         "related": ["laser-engraving", "awards", "custom-apparel"],
     },
+    "signs-banners-stickers": {
+        "label": "Signs, Banners & Stickers",
+        "nav": "Signs, Banners &amp; Stickers",
+        "meta_title": "Custom Signs, Banners & Stickers | Design & Printing in Atlanta | Custom Creations Unlimited",
+        "meta_desc": "Custom signs, banners and stickers designed and printed in Atlanta — lobby and storefront signs, vinyl and trade-show banners, die-cut stickers and decals. Free design proof.",
+        "keywords": "custom signs, custom banners, custom stickers, vinyl banners, die-cut stickers, trade show banners, storefront signs, yard signs, decals, Atlanta sign shop",
+        "eyebrow": "New · Signs, Banners & Stickers",
+        "h1_html": 'Signs, banners &amp; stickers that <em class="text-gradient">get noticed.</em>',
+        "hero_sub": "Designed and printed in-house for businesses, events and organizations — from a lobby wall sign to a grand-opening banner to a sheet of die-cut stickers. Send an idea, get a free proof.",
+        "hero_visual": "Signs, banners and stickers",
+        "hero_media_html": '<img class="ph-img" src="../assets/img/sbs-hero.webp" alt="A rolled vinyl banner, rigid yard sign and sticker sheet in navy and gold" width="1200" height="896" decoding="async" fetchpriority="high" />',
+        "hero_cta2": ("#signs", "See what we make"),
+        "badge": ("Now offering", "signs · banners · stickers"),
+        "stats": [("Design help", "free proof first"), ("Indoor + outdoor", "right material, every time"), ("One to many", "any quantity")],
+        "overview_h": "One partner for everything your brand displays.",
+        "overview_p": [
+            "Your customers see your signs, banners and stickers long before they see anything else. We design and produce all three, so the look stays consistent from the front door to the trade-show floor to the laptop lid.",
+            "Tell us what you need and where it is going. We will handle the layout, recommend the right material and show you a proof before we print.",
+        ],
+        "checklist": [
+            ("Custom signs", "lobby, storefront, yard, A-frame and event signage."),
+            ("Banners", "vinyl, fabric backdrops and retractable stands."),
+            ("Stickers & decals", "die-cut, kiss-cut sheets and labels."),
+        ],
+        "overview_media": "Trade show display",
+        "overview_media_html": '<img class="ph-img" src="../assets/img/sbs-tradeshow.webp" alt="Trade show booth with a retractable banner, backdrop and sign in navy and gold" width="1200" height="896" loading="lazy" decoding="async" />',
+        "benefits": [
+            ("palette", "Design help included", "Send a logo, an idea or a rough sketch — we build the layout and send a free proof first."),
+            ("shield", "Indoor & outdoor", "Materials chosen for where it will hang, stand or stick — short-term or long-term."),
+            ("layers", "One sign or a hundred", "From a single custom piece to matching sets for every location."),
+            ("target", "On-brand, every time", "Your colors and logo carried across signs, banners and stickers so everything matches."),
+        ],
+        "blocks": [
+            ("signs", "Custom Signs", "Your name, front and center.",
+             "From a lobby wall to a storefront window, a good sign tells people you are established before anyone says a word. We design and produce custom signs sized and finished for where they will live.",
+             [("Lobby & wall signs", "dimensional letters, acrylic and wood."), ("Storefront & window signs", "make the entrance impossible to miss."),
+              ("Yard, A-frame & real-estate signs", "portable and easy to update."), ("Event & directional signs", "guide guests and set the tone.")],
+             "sbs-signs.webp", "Navy acrylic wall sign with gold dimensional letters in an office lobby", True),
+            ("banners", "Banners", "Big, bold and impossible to miss.",
+             "Grand openings, sales, school spirit, sponsorships and events — a banner turns a plain wall or fence into a message people read from across the street.",
+             [("Vinyl banners", "hemmed with grommets for easy hanging."), ("Fabric backdrops", "a polished look for events and photos."),
+              ("Retractable banner stands", "set up in minutes, pack away flat."), ("Trade-show displays", "banners, backdrops and signs that match.")],
+             "sbs-banners.webp", "Storefront with a navy and gold Grand Opening vinyl banner", False),
+            ("stickers", "Stickers & Decals", "Small ways to build a big brand.",
+             "Stickers travel — on laptops, bottles, packaging and handouts. We make them in the shapes, sizes and finishes that suit your brand.",
+             [("Die-cut stickers", "cut to the exact shape of your design."), ("Kiss-cut sticker sheets", "peel one at a time, perfect for giveaways."),
+              ("Labels & packaging seals", "a finishing touch on every order."), ("Custom decals", "for windows, walls and equipment.")],
+             "sbs-stickers.webp", "Die-cut and kiss-cut navy and gold stickers on a stone desk", True),
+        ],
+        "industries": ["realestate", "corporate", "nonprofits", "schools", "sports", "weddings"],
+        "faqs": [
+            ("Can you design it for me?", "Yes. Send your logo, an idea or even a rough sketch and we will build the layout. You get a free design proof to review before anything is produced."),
+            ("Do you make signs and banners for outdoor use?", "Yes. Tell us where it will be displayed and for how long, and we will recommend materials suited to that — indoor, outdoor, short-term or long-term."),
+            ("What sizes and quantities can you do?", "From a single custom piece to larger runs, and from small stickers to large-format banners. Share the size and quantity you have in mind and we will confirm what works."),
+            ("Can you match my brand colors?", "We will match your brand as closely as the material allows. Send your logo files and color references, and the proof will show you what to expect."),
+            ("How quickly can I get it?", "Timing depends on the product and quantity. Rush turnaround is available on many items, so include your deadline when you request a quote."),
+        ],
+        "related": ["awards", "personalized-gifts", "promotional-products"],
+    },
 }
 
-ORDER = ["embroidery", "custom-apparel", "promotional-products", "awards", "laser-engraving", "personalized-gifts"]
+ORDER = ["embroidery", "custom-apparel", "promotional-products", "awards", "laser-engraving", "personalized-gifts", "signs-banners-stickers"]
 
 # --------------------------------------------------------------------------
 # Section builders
@@ -370,6 +430,26 @@ ARROW = '<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" st
 CHECK = '<svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 STAR = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.8L12 17.8 5.9 20.4l1.4-6.8L2.2 9l6.9-.7z"/></svg>'
 
+def blocks_html(d):
+    """Optional alternating image/text sections (id, eyebrow, h2, intro, bullets, image, alt, reverse)."""
+    out = []
+    for sid, eyebrow, h2, intro, bullets, img, alt, reverse in d.get("blocks", []):
+        items = "".join(f'<li>{CHECK}<span><strong>{t}</strong> — {x}</span></li>' for t, x in bullets)
+        out.append(f'''    <section class="section" aria-labelledby="{sid}">
+      <div class="container split{" split--reverse" if reverse else ""}">
+        <div data-reveal>
+          <span class="eyebrow">{eyebrow}</span>
+          <h2 id="{sid}" style="margin:1rem 0 1.2rem">{h2}</h2>
+          <p>{intro}</p>
+          <ul class="check-list">{items}</ul>
+          <div style="margin-top:1.8rem"><a class="btn btn--gold" href="../quote.html">Get a quote {ARROW}</a></div>
+        </div>
+        <div class="media-frame split__media" data-reveal data-delay="1"><img class="ph-img" src="../assets/img/{img}" alt="{alt}" width="1200" height="896" loading="lazy" decoding="async" /></div>
+      </div>
+    </section>
+''')
+    return "".join(o + "\n" for o in out)
+
 def build(slug):
     d = SERVICES[slug]
     stats = "".join(f'<div class="svc-stat"><strong>{a}</strong><span>{b}</span></div>' for a, b in d["stats"])
@@ -380,11 +460,11 @@ def build(slug):
         for i, (ic, t, x) in enumerate(d["benefits"]))
     products = "".join(
         f'''<article class="prod" data-reveal data-delay="{i%4}"><div class="prod__media"><div class="ph" data-label="{n}"></div></div><div class="prod__body"><div class="prod__name">{n}</div><div class="prod__meta">{m}</div></div></article>'''
-        for i, (n, m) in enumerate(d["products"]))
+        for i, (n, m) in enumerate(d.get("products", [])))
     spans = ["span-6 tall", "span-6", "span-4", "span-4", "span-4", "span-6"]
     gallery = "".join(
         f'''<figure class="gallery-item {spans[i%len(spans)]}" data-reveal><div class="ph" data-label="{g}"></div><figcaption class="gallery-item__overlay"><span class="gallery-item__cat">{d["label"]}</span><span class="gallery-item__title">{g}</span></figcaption></figure>'''
-        for i, g in enumerate(d["gallery"]))
+        for i, g in enumerate(d.get("gallery", [])))
     industries = "".join(
         f'''<a class="industry-chip" href="../industries.html"><span class="industry-chip__icon">{IND[k][2]}</span><span>{IND[k][0]}<small>{IND[k][1]}</small></span></a>'''
         for k in d["industries"])
@@ -394,17 +474,74 @@ def build(slug):
     related = "".join(
         f'''<a class="related-card" href="{r}.html"><span class="related-card__icon">{SVC_ICON[r]}</span><h3>{SERVICES[r]["nav"]}</h3><p>{SERVICES[r]["hero_sub"][:90].rsplit(" ",1)[0]}…</p><span class="link-arrow">Explore {ARROW}</span></a>'''
         for r in d["related"])
-    tq, tn, tr, ti = d["testi"]
+    star = STAR
+    if d.get("products"):
+        products_section = SEC_PRODUCTS.safe_substitute(products=products) + "\n\n"
+    else:
+        products_section = ""
+    if d.get("gallery"):
+        gallery_section = SEC_GALLERY.safe_substitute(gallery=gallery) + "\n\n"
+    else:
+        gallery_section = ""
+    if d.get("testi"):
+        tq, tn, tr, ti = d["testi"]
+        testimonial_section = SEC_TESTI.safe_substitute(testi_quote=tq, testi_name=tn, testi_role=tr, testi_initials=ti, star="$star") + "\n\n"
+    else:
+        testimonial_section = ""
+    hero_media = d.get("hero_media_html") or f'<div class="ph" data-label="{d["hero_visual"]}"></div>'
+    overview_media_html = d.get("overview_media_html") or f'<div class="ph" data-label="{d["overview_media"]}"></div>'
 
     return TEMPLATE.safe_substitute(
         slug=slug, meta_title=d["meta_title"], meta_desc=d["meta_desc"], keywords=d["keywords"],
         label=d["label"], eyebrow=d["eyebrow"], h1_html=d["h1_html"], hero_sub=d["hero_sub"],
-        hero_icon=SVC_ICON[slug], hero_visual=d["hero_visual"], stats=stats,
-        overview_h=d["overview_h"], overview_p=overview_p, checklist=checklist, overview_media=d["overview_media"],
-        benefits=benefits, products=products, gallery=gallery, industries=industries,
-        testi_quote=tq, testi_name=tn, testi_role=tr, testi_initials=ti,
+        hero_icon=SVC_ICON[slug], hero_media=hero_media, stats=stats,
+        hero_cta2_href=d.get("hero_cta2", ("#work", "View Examples"))[0],
+        hero_cta2_label=d.get("hero_cta2", ("#work", "View Examples"))[1],
+        badge_a=d.get("badge", ("In-house", "craftsmanship"))[0], badge_b=d.get("badge", ("In-house", "craftsmanship"))[1],
+        overview_h=d["overview_h"], overview_p=overview_p, checklist=checklist, overview_media_html=overview_media_html,
+        extra_sections=blocks_html(d),
+        products_section=products_section, gallery_section=gallery_section, testimonial_section=testimonial_section,
+        industries=industries, benefits=benefits,
         faqs=faqs, related=related, mega=mega_links(),
     )
+
+
+# Optional page sections. A service may omit "products", "gallery" or "testi";
+# its section is then left out instead of shown empty.
+SEC_PRODUCTS = Template(r"""    <!-- POPULAR PRODUCTS -->
+    <section class="section" aria-labelledby="prod-h">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Popular products</span>
+          <h2 id="prod-h">What we make most.</h2>
+          <p class="lead">A starting point — if you don't see it here, just ask. We can brand almost anything.</p>
+        </div>
+        <div class="prod-grid">$products</div>
+      </div>
+    </section>""")
+SEC_GALLERY = Template(r"""    <!-- GALLERY -->
+    <section class="section section--tight" id="work" aria-labelledby="gal-h">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Recent work</span>
+          <h2 id="gal-h">A look at what's possible.</h2>
+        </div>
+        <div class="gallery-grid">$gallery</div>
+      </div>
+    </section>""")
+SEC_TESTI = Template(r"""    <!-- TESTIMONIAL -->
+    <section class="section section--tight" aria-label="Client testimonial">
+      <div class="container" style="max-width:780px">
+        <article class="card testi-card" data-reveal style="text-align:center;align-items:center">
+          <span class="stars" aria-label="5 out of 5 stars">$star$star$star$star$star</span>
+          <p class="testi-card__quote" style="font-size:1.4rem;margin-top:1rem">“$testi_quote”</p>
+          <div class="testi-card__author" style="border:0;justify-content:center;margin-top:1.4rem;padding-top:0">
+            <span class="testi-card__avatar">$testi_initials</span>
+            <div style="text-align:left"><div class="testi-card__name">$testi_name</div><div class="testi-card__role">$testi_role</div></div>
+          </div>
+        </article>
+      </div>
+    </section>""")
 
 # --------------------------------------------------------------------------
 # Page template
@@ -429,7 +566,7 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=10" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=11" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0f'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='11' font-weight='700' fill='%23c8a24a'%3ECCU%3C/text%3E%3C/svg%3E" />
   <script type="application/ld+json">
   {
@@ -515,7 +652,7 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
         </button>
         <div class="mobile-nav__sub" id="m-services">
           <a href="embroidery.html">Embroidery</a><a href="custom-apparel.html">Custom Apparel</a><a href="promotional-products.html">Promotional Products</a>
-          <a href="awards.html">Awards &amp; Recognition</a><a href="laser-engraving.html">Laser Engraving</a><a href="personalized-gifts.html">Personalized Gifts</a>
+          <a href="awards.html">Awards &amp; Recognition</a><a href="laser-engraving.html">Laser Engraving</a><a href="personalized-gifts.html">Personalized Gifts</a><a href="signs-banners-stickers.html">Signs, Banners &amp; Stickers</a>
         </div>
       </li>
       <li><a class="mobile-nav__link" href="../shop.html">Shop</a></li>
@@ -550,15 +687,15 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
             <div class="svc-hero__cta" data-reveal data-delay="3">
               <a class="btn btn--gold btn--lg" href="../quote.html">Request a Quote
                 <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              <a class="btn btn--ghost btn--lg" href="#work">View Examples</a>
+              <a class="btn btn--ghost btn--lg" href="$hero_cta2_href">$hero_cta2_label</a>
             </div>
             <div class="svc-hero__stats" data-reveal data-delay="4">$stats</div>
           </div>
           <div class="svc-hero__visual" data-reveal data-delay="2" aria-hidden="true">
-            <div class="media-frame"><div class="ph" data-label="$hero_visual"></div></div>
+            <div class="media-frame">$hero_media</div>
             <div class="hero-badge float">
               <span class="hero-badge__icon">$hero_icon</span>
-              <div><strong>In-house</strong><span>craftsmanship</span></div>
+              <div><strong>$badge_a</strong><span>$badge_b</span></div>
             </div>
           </div>
         </div>
@@ -574,7 +711,7 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
           $overview_p
           <ul class="check-list">$checklist</ul>
         </div>
-        <div class="media-frame split__media" data-reveal data-delay="1" aria-hidden="true"><div class="ph" data-label="$overview_media"></div></div>
+        <div class="media-frame split__media" data-reveal data-delay="1" aria-hidden="true">$overview_media_html</div>
       </div>
     </section>
 
@@ -589,30 +726,7 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
       </div>
     </section>
 
-    <!-- POPULAR PRODUCTS -->
-    <section class="section" aria-labelledby="prod-h">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">Popular products</span>
-          <h2 id="prod-h">What we make most.</h2>
-          <p class="lead">A starting point — if you don't see it here, just ask. We can brand almost anything.</p>
-        </div>
-        <div class="prod-grid">$products</div>
-      </div>
-    </section>
-
-    <!-- GALLERY -->
-    <section class="section section--tight" id="work" aria-labelledby="gal-h">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">Recent work</span>
-          <h2 id="gal-h">A look at what's possible.</h2>
-        </div>
-        <div class="gallery-grid">$gallery</div>
-      </div>
-    </section>
-
-    <!-- INDUSTRIES -->
+$extra_sections$products_section$gallery_section    <!-- INDUSTRIES -->
     <section class="section section--tight" aria-labelledby="ind-h" style="background:var(--bg-soft)">
       <div class="container">
         <div class="section-head section-head--center" data-reveal>
@@ -623,21 +737,7 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
       </div>
     </section>
 
-    <!-- TESTIMONIAL -->
-    <section class="section section--tight" aria-label="Client testimonial">
-      <div class="container" style="max-width:780px">
-        <article class="card testi-card" data-reveal style="text-align:center;align-items:center">
-          <span class="stars" aria-label="5 out of 5 stars">$star$star$star$star$star</span>
-          <p class="testi-card__quote" style="font-size:1.4rem;margin-top:1rem">“$testi_quote”</p>
-          <div class="testi-card__author" style="border:0;justify-content:center;margin-top:1.4rem;padding-top:0">
-            <span class="testi-card__avatar">$testi_initials</span>
-            <div style="text-align:left"><div class="testi-card__name">$testi_name</div><div class="testi-card__role">$testi_role</div></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- FAQ -->
+$testimonial_section    <!-- FAQ -->
     <section class="section" aria-labelledby="faq-h" style="background:var(--bg-soft)">
       <div class="container">
         <div class="section-head section-head--center" data-reveal>
@@ -699,7 +799,7 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
         <div class="footer-col">
           <h4>Services</h4>
           <a href="embroidery.html">Embroidery</a><a href="custom-apparel.html">Custom Apparel</a><a href="promotional-products.html">Promotional Products</a>
-          <a href="awards.html">Awards &amp; Recognition</a><a href="laser-engraving.html">Laser Engraving</a><a href="personalized-gifts.html">Personalized Gifts</a>
+          <a href="awards.html">Awards &amp; Recognition</a><a href="laser-engraving.html">Laser Engraving</a><a href="personalized-gifts.html">Personalized Gifts</a><a href="signs-banners-stickers.html">Signs, Banners &amp; Stickers</a>
         </div>
         <div class="footer-col">
           <h4>Company</h4>

@@ -16,6 +16,7 @@ SVC = [
     ("awards", "Awards & Recognition", 'M8 4h8v4a4 4 0 01-8 0zM6 6H4v2a3 3 0 003 3M18 6h2v2a3 3 0 01-3 3M9 20h6l-1-4h-4z'),
     ("laser-engraving", "Laser Engraving", 'M3 17l8-8 4 4M14 6l4 4 3-3-4-4zM5 21l3-1 1-3'),
     ("personalized-gifts", "Personalized Gifts", 'M4 9h16v11H4zM3 5h18v4H3zM12 5v15M9 5s-2-3 1-3 2 3 2 3M15 5s2-3-1-3-2 3-2 3'),
+    ("signs-banners-stickers", "Signs, Banners & Stickers", 'M5 21V4M5 5h13l-3 4 3 4H5'),
 ]
 ARROW = '<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 CHECK = '<svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -158,7 +159,7 @@ def page(slug, title, desc, keywords, active, body, schema=""):
   <meta property="og:image" content="https://www.ccucustom.com/assets/img/og-cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   {FONT}
-  <link rel="stylesheet" href="assets/css/styles.css?v=10" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=11" />
   <link rel="icon" href="{FAVICON}" />
   {schema}
 </head>

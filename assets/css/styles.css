@@ -1286,3 +1286,31 @@ body.has-light-hero .site-header:not(.is-scrolled) .brand__mark rect { fill: rgb
 [data-theme="dark"] body.has-light-hero .site-header:not(.is-scrolled) .icon-btn { color: rgba(247,244,238,.88); border-color: rgba(247,244,238,.20); }
 [data-theme="dark"] body.has-light-hero .site-header:not(.is-scrolled) .icon-btn:hover { border-color: var(--gold-400); color: var(--gold-300); }
 [data-theme="dark"] body.has-light-hero .site-header:not(.is-scrolled) .brand__mark rect { fill: rgba(247,244,238,.12); }
+
+/* ---- New: Signs, Banners & Stickers highlight (home page) ---------------
+   A small "New" pill in the hero and a full-width card under the studio grid.
+   Follows the same light/dark toggle as the rest of the hero. */
+.hero--ed__new{ display:inline-flex; align-items:center; gap:.6rem; margin-bottom:1.2rem;
+  padding:.32rem .9rem .32rem .35rem; border-radius:999px; text-decoration:none;
+  border:1px solid rgba(173,136,56,.45); background:rgba(200,162,74,.10);
+  color:var(--ink-800); font-size:.86rem; font-weight:600; transition:background .2s ease; }
+.hero--ed__new b{ background:var(--gold-500); color:#14141b; border-radius:999px; padding:.18rem .6rem;
+  font-size:.7rem; letter-spacing:.08em; text-transform:uppercase; }
+.hero--ed__new svg{ width:16px; height:16px; flex:none; transition:transform .2s ease; }
+.hero--ed__new:hover{ background:rgba(200,162,74,.22); }
+.hero--ed__new:hover svg{ transform:translateX(3px); }
+[data-theme="dark"] .hero--ed__new{ color:#fff; border-color:rgba(227,201,136,.45); }
+
+.sbs-feature{ grid-column:1 / -1; display:grid; grid-template-columns:1fr; padding:0; overflow:hidden; }
+.sbs-feature__media{ position:relative; aspect-ratio:4 / 3; }
+.sbs-feature__media img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.sbs-feature__body{ display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
+  gap:.7rem; padding:clamp(1.4rem,3vw,2.6rem); }
+.sbs-feature__body h3{ margin:0; }
+.sbs-feature__body p{ margin:0; max-width:46ch; }
+.sbs-feature__tag{ background:var(--gold-500); color:#14141b; border-radius:999px; padding:.2rem .7rem;
+  font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+@media (min-width:760px){
+  .sbs-feature{ grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); }
+  .sbs-feature__media{ aspect-ratio:auto; min-height:280px; }
+}
