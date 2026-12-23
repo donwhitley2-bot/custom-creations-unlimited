@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<script>(function(){var K="ccuToolsAuth",PW="JustLaserIt",HOME="../index.html";try{if(sessionStorage.getItem(K)==="1")return}catch(e){}for(var i=0;i<3;i++){var a=window.prompt("Custom Creations — Tools area is password protected.\nEnter the password:");if(a===null){location.replace(HOME);return}if(a===PW){try{sessionStorage.setItem(K,"1")}catch(e){}return}}alert("Incorrect password.");location.replace(HOME)})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order Entry — Custom Creations Unlimited</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#14141b; --ivory:#f7f4ee; --ivory-2:#efe9df; --paper:#fff;
+  --gold:#c8a24a; --gold-lt:#e3c988; --gold-dk:#8a6c2c;
+  --muted:#565663; --faint:#8a8a96; --line:rgba(20,20,28,.12); --line-2:rgba(20,20,28,.2);
+  --ok:#1f7a4d; --bad:#a33232; --radius:14px;
+}
+body{background:var(--ivory);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;
+  font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15}
+.top{background:var(--ink);color:var(--ivory);padding:1rem 1.4rem;display:flex;align-items:center;
+  justify-content:space-between;gap:1rem;flex-wrap:wrap;position:sticky;top:0;z-index:20}
+.top h1{font-size:1.15rem}
+.top .sub{font-size:.78rem;color:#b8b4ab}
+.top a{color:var(--gold-lt);text-decoration:none;font-size:.85rem;font-weight:600}
+.wrap{max-width:860px;margin:0 auto;padding:1.2rem 1.2rem 4rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;margin-bottom:1.1rem}
+.card h2{font-size:1.05rem;margin-bottom:.2rem}
+.card .hint{font-size:.8rem;color:var(--faint);margin-bottom:.9rem}
+.step{display:inline-flex;align-items:center;justify-content:center;width:1.4rem;height:1.4rem;
+  border-radius:50%;background:linear-gradient(135deg,var(--gold-lt),var(--gold-dk));color:#1a1408;
+  font-size:.72rem;font-weight:800;margin-right:.45rem}
+.grid{display:grid;gap:.75rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.span2{grid-column:1/-1}
+@media(max-width:560px){.grid,.grid.g3{grid-template-columns:1fr}}
+label{display:block;font-size:.76rem;font-weight:600;color:var(--muted);margin-bottom:.25rem;letter-spacing:.02em}
+label .req{color:var(--bad)}
+input,select,textarea{width:100%;padding:.6rem .65rem;font:inherit;font-size:16px;
+  border:1px solid var(--line-2);border-radius:9px;background:var(--paper);color:var(--ink)}
+textarea{min-height:4.4rem;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent}
+input[readonly]{background:var(--ivory-2);color:var(--muted);font-weight:700}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;font:inherit;font-weight:700;
+  font-size:.95rem;padding:.8rem 1.2rem;border-radius:10px;border:1px solid transparent;cursor:pointer}
+.btn.primary{background:linear-gradient(135deg,var(--gold-lt),var(--gold));color:#1a1408;flex:1}
+.btn.primary[disabled]{opacity:.6;cursor:wait}
+.btn.ghost{background:var(--paper);border-color:var(--line-2);color:var(--ink)}
+.btnrow{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem}
+#msg{display:none;margin-top:.9rem;padding:.75rem .85rem;border-radius:10px;font-size:.88rem}
+#msg.on{display:block}
+#msg.ok{background:#e9f4ee;color:#155e38}
+#msg.err{background:#f9e9e9;color:#8d2a2a}
+.copyhelp{font-size:.8rem;color:var(--muted);margin-top:.7rem}
+.copyhelp b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="top">
+  <div>
+    <h1>Order Entry</h1>
+    <div class="sub">Log a new order. It is emailed to the shop and can be pasted into the order tracker.</div>
+  </div>
+  <a href="../index.html">&larr; Back to site</a>
+</div>
+
+<div class="wrap">
+<form id="orderForm" action="https://formspree.io/f/xykqkqao" method="POST" novalidate>
+  <input type="hidden" name="_subject" id="fSubject" value="New order">
+  <input type="hidden" name="form_type" value="order-entry">
+  <input type="hidden" name="summary" id="fSummary">
+  <div class="hp" aria-hidden="true"><label>Leave blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+
+  <section class="card">
+    <h2><span class="step">1</span>Customer</h2>
+    <p class="hint">Who is the order for?</p>
+    <div class="grid">
+      <div class="span2"><label for="customer">Customer name <span class="req">*</span></label>
+        <input id="customer" name="customer" required autocomplete="off"></div>
+      <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="off"></div>
+      <div><label for="cemail">Email</label><input id="cemail" name="customer_email" type="email" inputmode="email" autocomplete="off"></div>
+      <div class="span2"><label for="source">How they found us</label>
+        <select id="source" name="how_found">
+          <option value=""></option><option>Referral</option><option>Repeat customer</option><option>Instagram</option>
+          <option>Facebook</option><option>Website</option><option>Walk-in</option><option>Other</option>
+        </select></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">2</span>Product</h2>
+    <p class="hint">What are they ordering?</p>
+    <div class="grid">
+      <div><label for="product">Product <span class="req">*</span></label>
+        <select id="product" name="product" required>
+          <option value=""></option><option>DTF apparel</option><option>Embroidery</option><option>Mugs</option>
+          <option>Tumblers</option><option>Awards / engraving</option><option>Signs / banners / stickers</option><option>Other</option>
+        </select></div>
+      <div><label for="qty">Quantity</label><input id="qty" name="qty" type="number" inputmode="numeric" min="0" step="1"></div>
+      <div class="span2"><label for="item">Item &amp; color</label>
+        <input id="item" name="item_color" placeholder="e.g. Gildan 5000 tee, black" autocomplete="off"></div>
+      <div class="span2"><label for="sizes">Sizes / details</label>
+        <textarea id="sizes" name="sizes_details" placeholder="e.g. S x2, M x5, L x3, XL x2 — or mug size, tumbler type, etc."></textarea></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">3</span>Artwork &amp; proof</h2>
+    <p class="hint">Where is the design?</p>
+    <div class="grid">
+      <div><label for="art">Artwork / proof status</label>
+        <select id="art" name="artwork_proof">
+          <option>Not received</option><option>Received</option><option>Proof sent</option><option>Proof approved</option>
+        </select></div>
+      <div><label for="place">Placement &amp; size</label>
+        <input id="place" name="placement_size" placeholder="e.g. Front chest 4in, back 12in" autocomplete="off"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">4</span>Money &amp; dates</h2>
+    <p class="hint">Price, deposit and when it is due.</p>
+    <div class="grid g3">
+      <div><label for="total">Total ($)</label><input id="total" name="total" type="number" inputmode="decimal" min="0" step="0.01"></div>
+      <div><label for="deposit">Deposit ($)</label><input id="deposit" name="deposit" type="number" inputmode="decimal" min="0" step="0.01"></div>
+      <div><label for="balance">Balance ($)</label><input id="balance" name="balance" readonly tabindex="-1"></div>
+      <div><label for="received">Date received</label><input id="received" name="date_received" type="date"></div>
+      <div><label for="due">Due date</label><input id="due" name="due_date" type="date"></div>
+      <div><label for="pship">Pickup / ship</label>
+        <select id="pship" name="pickup_ship"><option value=""></option><option>Pickup</option><option>Local delivery</option><option>Ship</option></select></div>
+      <div><label for="orderno">Order #</label><input id="orderno" name="order_number" autocomplete="off"></div>
+      <div class="span2"><label for="status">Status</label>
+        <select id="status" name="status">
+          <option>New</option><option>Awaiting artwork</option><option>Proof sent</option><option>Approved</option>
+          <option>In production</option><option>Ready</option><option>Delivered</option><option>Cancelled</option>
+        </select></div>
+      <div class="span2"><label for="notes">Notes</label><textarea id="notes" name="notes"></textarea></div>
+    </div>
+  </section>
+
+  <div class="btnrow">
+    <button class="btn primary" id="submitBtn" type="submit">Submit order</button>
+    <button class="btn ghost" id="newBtn" type="button">Clear form</button>
+  </div>
+  <div id="msg" role="status" aria-live="polite"></div>
+
+  <section class="card" style="margin-top:1.1rem">
+    <h2>Copy into the order tracker</h2>
+    <p class="hint">Optional. Paste into the next empty row of the spreadsheet. Two pieces, so the Balance formula in column N is left alone.</p>
+    <div class="btnrow">
+      <button class="btn ghost" type="button" id="copyAM">Copy columns A&ndash;M</button>
+      <button class="btn ghost" type="button" id="copyOS">Copy columns O&ndash;S</button>
+    </div>
+    <p class="copyhelp"><b>A&ndash;M</b> goes in column A (order, customer, product, status, dates, item, qty, sizes, artwork, placement, total, deposit). <b>O&ndash;S</b> goes in column O (phone, email, pickup/ship, notes, how they found us).</p>
+  </section>
+</form>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var f=$("orderForm");
+  function pad(n){return (n<10?"0":"")+n}
+  function today(){var d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+  function mdy(v){if(!v)return"";var p=v.split("-");return (+p[1])+"/"+(+p[2])+"/"+p[0]}
+  function num(v){var n=parseFloat(v);return isNaN(n)?null:n}
+  function money(n){return n===null?"":n.toFixed(2)}
+  function defaults(){
+    $("received").value=today();
+    var d=new Date();
+    $("orderno").value="CCU-"+pad(d.getMonth()+1)+pad(d.getDate())+"-"+pad(d.getHours())+pad(d.getMinutes());
+    $("balance").value="";
+  }
+  function balance(){
+    var t=num($("total").value),d=num($("deposit").value)||0;
+    $("balance").value=t===null?"":money(t-d);
+  }
+  $("total").addEventListener("input",balance);
+  $("deposit").addEventListener("input",balance);
+
+  function clean(s){return String(s||"").replace(/[\t\r\n]+/g," ").trim()}
+  function colsAM(){
+    var t=num($("total").value),d=num($("deposit").value);
+    return [$("orderno").value,$("customer").value,$("product").value,$("status").value,mdy($("due").value),
+      mdy($("received").value),$("item").value,$("qty").value,$("sizes").value,$("art").value,$("place").value,
+      t===null?"":money(t),d===null?"":money(d)].map(clean).join("\t");
+  }
+  function colsOS(){
+    return [$("phone").value,$("cemail").value,$("pship").value,$("notes").value,$("source").value].map(clean).join("\t");
+  }
+  function summary(){
+    var L=[];
+    function add(k,v){v=clean(v);if(v)L.push(k+": "+v)}
+    add("Order #",$("orderno").value);add("Customer",$("customer").value);add("Phone",$("phone").value);
+    add("Email",$("cemail").value);add("How they found us",$("source").value);
+    add("Product",$("product").value);add("Item & color",$("item").value);add("Qty",$("qty").value);
+    add("Sizes / details",$("sizes").value);add("Artwork / proof",$("art").value);add("Placement & size",$("place").value);
+    var t=num($("total").value),d=num($("deposit").value);
+    if(t!==null)add("Total","$"+money(t));if(d!==null)add("Deposit","$"+money(d));
+    if(t!==null)add("Balance","$"+money(t-(d||0)));
+    add("Received",mdy($("received").value));add("Due",mdy($("due").value));add("Pickup / ship",$("pship").value);
+    add("Status",$("status").value);add("Notes",$("notes").value);
+    return L.join("\n");
+  }
+  function show(kind,html){var m=$("msg");m.className="on "+kind;m.innerHTML=html}
+  function copy(text,label){
+    function done(){show("ok",label+" copied.")}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done,fallback)}else fallback();
+    function fallback(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+      document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done()}catch(e){show("err","Could not copy. Select and copy manually.")}
+      document.body.removeChild(ta)}
+  }
+  $("copyAM").addEventListener("click",function(){copy(colsAM(),"Columns A–M")});
+  $("copyOS").addEventListener("click",function(){copy(colsOS(),"Columns O–S")});
+
+  function reset(){f.reset();defaults();$("msg").className=""}
+  $("newBtn").addEventListener("click",reset);
+
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!clean($("customer").value)||!$("product").value){
+      show("err","Please enter the customer name and choose a product.");
+      (clean($("customer").value)?$("product"):$("customer")).focus();return;
+    }
+    $("fSummary").value=summary();
+    $("fSubject").value="New order: "+clean($("orderno").value)+" - "+clean($("customer").value)+" ("+$("product").value+")";
+    var btn=$("submitBtn");btn.disabled=true;btn.textContent="Sending…";
+    fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}})
+      .then(function(r){
+        if(r.ok){show("ok","Order <b>"+clean($("orderno").value)+"</b> sent. Use the copy buttons below to add it to the tracker, then clear the form.");}
+        else{return r.json().then(function(j){throw new Error((j&&j.errors&&j.errors[0]&&j.errors[0].message)||"Send failed")},function(){throw new Error("Send failed")})}
+      })
+      .catch(function(err){
+        show("err","The order was <b>not</b> sent ("+String(err.message||"network error").replace(/</g,"&lt;")+"). Your entries are still here — try again, or use the copy buttons to save it to the tracker.");
+      })
+      .then(function(){btn.disabled=false;btn.textContent="Submit order"});
+  });
+  defaults();
+})();
+</script>
+</body>
+</html>
